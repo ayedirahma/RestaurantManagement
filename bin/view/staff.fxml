@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.StaffController"
+      spacing="15"
+      alignment="CENTER"
+      prefWidth="450"
+      prefHeight="500">
+
+    <!-- TITRE -->
+    <Label text="Interface Staff"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+    <!-- DASHBOARD -->
+    <Button text="📊 Dashboard"
+            onAction="#afficherDashboard" />
+
+    <Label text="Nombre d'étudiants :" />
+    <Label fx:id="lblNbEtudiants" text="-" />
+
+    <Label text="Nombre du staff :" />
+    <Label fx:id="lblNbStaff" text="-" />
+
+    <Separator />
+
+    <!-- AJOUT MENU -->
+    <Label text="Ajouter un menu" />
+
+    <TextField fx:id="txtRepas"
+               promptText="Nom du repas" />
+
+    <Button text="➕ Ajouter Menu"
+            onAction="#ajouterMenu" />
+
+    <Separator />
+
+    <!-- VOIR MENU -->
+    <Button text="📋 Voir Menu"
+            onAction="#voirMenu" />
+
+    <TextArea fx:id="txtMenu"
+              prefHeight="180"
+              editable="false"
+              wrapText="true" />
+
+    <Separator />
+
+    <!-- RETOUR -->
+    <Button text="⬅ Retour"
+            onAction="#retour" />
+
+</VBox>
+
+
+
+
+
+
+
+
+

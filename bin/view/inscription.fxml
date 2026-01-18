@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="15"
+      alignment="CENTER"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.InscriptionController">
+
+    <Label text="Restaurant Universitaire IHEC"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+    <Label text="Inscription pour le repas du lendemain"
+           style="-fx-font-size: 14px;" />
+
+    <TextField fx:id="txtCin"
+               promptText="CIN"
+               prefWidth="220"/>
+
+    <TextField fx:id="txtNom"
+               promptText="Nom"
+               prefWidth="220"/>
+
+    <TextField fx:id="txtPrenom"
+               promptText="Prénom"
+               prefWidth="220"/>
+
+    <Button text="Valider l'inscription"
+            onAction="#inscrire"
+            prefWidth="220"/>
+
+    <Label fx:id="lblMessage"
+           text=""
+           style="-fx-font-weight: bold;" />
+
+    <Separator />
+
+    <Label text="Menu de la semaine :" />
+
+    <TextArea fx:id="txtMenuSemaineEtudiant"
+              prefWidth="300"
+              prefHeight="150"
+              editable="false"/>
+
+    <Button text="Voir le menu"
+            onAction="#afficherMenu"
+            prefWidth="220"/>
+
+    <Separator />
+
+    <Button text="Retour"
+            onAction="#retour"
+            prefWidth="150"/>
+
+</VBox>
+
+
+
